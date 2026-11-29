@@ -18,6 +18,7 @@ Currently enrolled in the **Program In AI Driven Data Analytics**, focusing on d
 
 | Repo | What I practised |
 |---|---|
+| [Data Analytics Mini Project](https://github.com/kphubaib/Data-Analytics-Mini-Project) | End-to-end Power BI dashboard project involving data cleaning, data modeling, DAX measures, star schema design, and interactive visualizations with drill-down, drill-through, bookmarks, slicers, and KPI reporting. |
 | [AI-Driven Data Analytics Program – Entri](https://github.com/kphubaib/Entri---Program-In-AI-Driven-Data-Analytics) | Documents my learning journey, coursework, assignments, practical exercises, assessments, and projects throughout the program|
 | [Linux Server Setup Foundation](https://github.com/kphubaib/Linux-Server-Setup-Foundation-) | Deploy and configure a Linux server from scratch |
 | [LVM Storage Management](https://github.com/kphubaib/LVM-Storage-Management) | Create and extend storage using LVM |
