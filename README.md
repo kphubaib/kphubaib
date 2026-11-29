@@ -40,4 +40,4 @@ Currently enrolled in the **Program In AI Driven Data Analytics**, focusing on d
 
 ---
 
-*Open to Linux / DevOps opportunities in Kerala and Remote*
+*Open to opportunities in Data Analytics, Power BI Development, Business Intelligence, Reporting, Linux Administration, and Cloud Operations across Kerala and Remote locations.*
