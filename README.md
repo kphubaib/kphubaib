@@ -1,6 +1,6 @@
 # Hi, I'm Hubaib KP 👋
 
-<p align="center"><strong>Desktop Engineer</strong> | <strong>AI Driven Data Analytics</strong> | <strong>Linux &amp; Cloud Practitioner</strong></p>
+### **Desktop Engineer | AI Driven Data Analytics | Linux & Cloud Practitioner**
 
 ---
 
